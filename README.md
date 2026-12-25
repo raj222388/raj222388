@@ -1,14 +1,13 @@
 <div align="center">
 
-# Hi, I'm Sushil Kumar 👋
+![Sushil Kumar — Android, web and AI developer](assets/banner.svg)
 
-**Android Development · Web Development · AI Projects**
-
-Building practical digital products for education, everyday workflows and real-world problems.
+**Computer Science & Engineering undergraduate · Developer · Building VEDA Pro**
 
 [![GitHub](https://img.shields.io/badge/GitHub-raj222388-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raj222388)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushil-kumar-998818301/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-146B50?style=flat-square)](https://sushil-k.netlify.app/)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-Read-146B50?style=flat-square)](RESUME.md)
 ![Open to opportunities](https://img.shields.io/badge/Open%20to-Internships%20%26%20Collaboration-198754?style=flat-square)
 
 </div>
@@ -57,6 +56,21 @@ An Android-first school ERP designed to bring school administration, students, t
 | [AI Form Builder](https://github.com/raj222388/ai-form-builder) | Public form workflows and form analytics |
 
 [Explore all public repositories →](https://github.com/raj222388?tab=repositories)
+
+## GitHub activity
+
+<div align="center">
+
+<img src="assets/stats.svg" width="48%" alt="GitHub public repository statistics" />
+<img src="assets/languages.svg" width="48%" alt="Primary languages by repository count" />
+
+![Contribution snake](assets/contribution-snake.svg)
+
+</div>
+
+Statistics use public repository metadata; primary language counts are repository counts, not lines of code. The contribution animation uses GitHub calendar data when the refresh workflow succeeds.
+
+[Repository guide](REPOSITORIES.md) · [Résumé](RESUME.md) · [GitHub Actions](https://github.com/raj222388/raj222388/actions)
 
 ## What I'm exploring
 
