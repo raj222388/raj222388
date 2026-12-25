@@ -1,0 +1,44 @@
+name: Profile refresh and tests
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 7 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/profile-refresh.yml'
+permissions:
+  contents: read
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Test renderers
+        run: python3 -m unittest discover -s scripts -p 'test_*.py' -v
+  refresh:
+    needs: tests
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Refresh public profile assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: raj222388
+        run: python3 scripts/refresh_profile.py
+      - name: Save changed assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/stats.svg assets/languages.svg assets/contribution-snake.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh public profile data'
+          git push
