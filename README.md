@@ -7,6 +7,8 @@
 Building practical digital products for education, everyday workflows and real-world problems.
 
 [![GitHub](https://img.shields.io/badge/GitHub-raj222388-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raj222388)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushil-kumar-998818301/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-146B50?style=flat-square)](https://sushil-k.netlify.app/)
 ![Open to opportunities](https://img.shields.io/badge/Open%20to-Internships%20%26%20Collaboration-198754?style=flat-square)
 
 </div>
@@ -39,15 +41,20 @@ An Android-first school ERP designed to bring school administration, students, t
 
 **Stack:** Kotlin, Jetpack Compose, Supabase, PostgreSQL
 
-### Public repositories
+### Education & school management
 
 | Project | Focus |
 | :--- | :--- |
-| [SchoolERP Pro](https://github.com/raj222388/school_erp) | School management, student and teacher records, digital ID cards and QR codes |
-| [AI Form Builder](https://github.com/raj222388/ai-form-builder) | Web application project exploring form-building workflows |
-| [AI Resume Pro](https://github.com/raj222388/ai-resume-pro) | Web application project focused on résumé-building workflows |
-| [Smart School Hub](https://github.com/raj222388/smart-school-hub) | Education-focused web application prototype |
-| [Edu Scan Folio](https://github.com/raj222388/edu-scan-folio) | Education-focused web project |
+| [SchoolERP Pro](https://github.com/raj222388/school_erp) | Student and teacher records, digital ID cards and QR codes |
+| [Smart School Hub](https://github.com/raj222388/smart-school-hub) | School administration dashboards, tutors and marketplace |
+| [Edu Scan Folio](https://github.com/raj222388/edu-scan-folio) | Student and teacher records and student detail pages |
+
+### AI & productivity
+
+| Project | Focus |
+| :--- | :--- |
+| [AI Resume Pro](https://github.com/raj222388/ai-resume-pro) | Résumé builder, editor and ATS analyzer |
+| [AI Form Builder](https://github.com/raj222388/ai-form-builder) | Public form workflows and form analytics |
 
 [Explore all public repositories →](https://github.com/raj222388?tab=repositories)
 
@@ -65,6 +72,6 @@ An Android-first school ERP designed to bring school administration, students, t
 
 **Let's build something useful together.**
 
-[View my GitHub projects](https://github.com/raj222388?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/sushil-kumar-998818301/) · [Portfolio](https://sushil-k.netlify.app/) · [GitHub projects](https://github.com/raj222388?tab=repositories)
 
 </div>
